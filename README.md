@@ -1,5 +1,3 @@
-i am noob at coding. i only weant to put stamps down 🔥
-
 <img width="99" height="56" alt="tumblr_pyhwq7i9Tk1y8ua8do7_r1_100" src="https://github.com/user-attachments/assets/049dfc22-d865-4a52-b340-c0048d3d5517" />
 <img width="99" height="56" alt="tumblr_pyhwq7i9Tk1y8ua8do6_100" src="https://github.com/user-attachments/assets/858ffd02-8cc5-4ebf-94f2-200ea12a0cfc" />
 <img width="101" height="58" alt="tumblr_9ed094ac2128dc6bda377a561a292770_e738b2a4_250" src="https://github.com/user-attachments/assets/190235b2-bcb3-4e7e-951e-5612cc1870e7" />
